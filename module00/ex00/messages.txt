@@ -1,0 +1,23 @@
+MESSAGE 1
+- Tool used: Claude
+- Original prompt: write me an email for my boss
+- Result: Claude did not write an email. It asked what the email was about and how formal it should be, because it had no context.
+- Improved prompt: I'm a project manager at Lumio, a 40-person company that makes lamps and light fittings. The company is moving its headquarters from Light City to the planet Magrathea, and I've decided to follow: I'm moving in 5 weeks. I'm also in charge of launching the AUBE lamp range for the client Bazar Betelgeuse, planned in 6 weeks. Write an email to Marek, my manager, asking how the move to Magrathea will work: the exact date and time, what each person has to prepare, and what the company covers. Keep it polite and professional, under 150 words, with a clear subject line.
+- Result: Claude wrote a complete, ready-to-send email to Marek with a clear subject line, three specific questions (date and time, preparation, what the company covers), and a mention of the AUBE launch timing.
+- What made the difference: I gave the AI my context, a clear goal, constraints (tone, length) and a format, so it had everything it needed to write the email.
+
+MESSAGE 2
+- Tool used: Claude
+- Original prompt: dinner idea
+- Result: Claude gave three generic dinner ideas (maqluba, musakhan wraps, eggs with tomato) and asked what I had in the fridge and what mood I was in, because it knew nothing about my household or my time.
+- Improved prompt: I'm a project manager moving to a new planet in 5 weeks, so my kitchen is half packed in moving boxes. I need a dinner idea for my household of 4: two adults and two children aged 9 and 6. It must be quick (30 minutes maximum), use simple ingredients and basic equipment (one pot or one pan), and be something the children will actually eat. Give me one main suggestion with a short ingredient list and the steps, then two alternatives in one line each.
+- Result: Claude gave one main dish (one-pot pasta with meat sauce and cheese, 25 minutes) with a full ingredient list, four steps, a tip for picky children, and two short alternatives (one-pot chicken and rice, potato and cheese omelet).
+- What made the difference: I described my household (4 people, two children), my time limit and my equipment, so the AI gave one practical recipe instead of generic ideas.
+
+MESSAGE 3
+- Tool used: Claude
+- Original prompt: explain pensions
+- Result: Claude gave a general, adult-level definition of a pension (with terms like "income" and "lump sum"), explained only the first step, and asked if I wanted to continue, because it did not know who the explanation was for.
+- Improved prompt: I'm a parent of two children, aged 9 and 6. My 9-year-old just asked me why their grandmother doesn't work anymore, and I want to explain what a pension is in a way they can understand. Please write the explanation as if I'm speaking to the 9-year-old: very simple words, a warm and friendly tone, one everyday example (like saving money in a piggy bank), and no more than 120 words. End with one short question the child could answer to check they understood.
+- Result: Claude wrote a ready-to-say explanation of about 115 words for a 9-year-old, using a piggy bank example, simple words, a warm tone, and a final question to check understanding.
+- What made the difference: I told the AI who the explanation was for (my 9-year-old), the situation, the tone, an example to use and a length limit, so it wrote exactly what I could say to my child.

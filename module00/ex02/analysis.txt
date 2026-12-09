@@ -1,0 +1,26 @@
+1. NOTICE PERIOD IN THE LEASE
+Three (3) months (Article 6.1 of the lease, which also aligns with the standard notice period in Article L-212 of the Housing Code unless reduced under Article L-213).
+
+2. REDUCED NOTICE PERIOD
+Possible: yes
+Reason(s):
+- The flat is in Light City (Ursa Minor Beta), which is listed as a high-demand rental area in the appendix.
+- My employer, Lumio, is relocating its headquarters to Magrathea and I am relocating in 5 weeks (employer relocation).
+(Note: Under Article L-213, the reason must be stated in the notice letter and proof must be provided when sending it; otherwise, the three-month notice period applies.)
+Article(s) of the Housing Code:
+Article L-213 (1° and 2°), read with the Appendix (and Article L-214 / Article L-215 for start of notice and rent during the notice period).
+
+3. EARLIEST DEPARTURE
+Letter sent: today
+Estimated receipt by the landlord: in 3 days
+Earliest possible departure: in 1 month and 3 days (assuming receipt in 3 days under Article L-214 and a one-month notice period under Article L-213)
+Compatible with the move in 5 weeks: yes
+Explanation:
+Under Article L-214, the notice period starts on the day the landlord receives the notice letter. With a reduced one-month notice period (roughly 4 weeks) and an estimated 3 days for recorded delivery with acknowledgement of receipt, earliest departure is around 1 month and 3 days from today, which fits a move in 5 weeks without paying extra rent—provided the reason is stated and proof is included when sending the notice as required by Article L-213.
+
+4. FORBIDDEN CLAUSES
+| Lease clause (article) | What it says | Housing Code article that forbids it |
+| Article 4.1 | Requires paying rent exclusively by direct debit from the tenant's bank account | Article L-220 (a) |
+| Article 4.2 | Imposes an automatic penalty of 10% of the rent per week of late payment | Article L-220 (b) |
+| Article 7.3 | Requires insuring the home exclusively with VOGON INSURANCE (chosen by the landlord) | Article L-220 (d) |
+| Article 7.5 | Strictly forbids keeping any pet whatsoever in the home (without the dangerous-species exception) | Article L-220 (c) |
