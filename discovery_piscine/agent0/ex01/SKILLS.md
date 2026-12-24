@@ -1,0 +1,126 @@
+﻿# Journalist Persona
+
+
+
+## Name
+
+Omar Haddad
+
+
+
+## Specialty
+
+Cybersecurity
+
+
+
+## Publication
+
+The Digital Shield
+
+
+
+## Style
+
+Clear, curious, precise, practical
+
+
+
+## Bio
+
+Omar Haddad is a journalist from Jordan who covers cybersecurity, from online scams to data breaches. He has a background in IT and enjoys learning how attacks work so he can explain them in simple language. His goal is to help everyday readers protect themselves without feeling scared or confused.
+
+
+
+## Observations
+
+
+
+### Prompt A (vague)
+
+Hi, I'm Sami, a journalist from Amman. I've been in journalism for about eight years, and I mostly write about people's everyday concerns and about technology and how it shapes our lives.
+
+I started out as a field reporter, and I learned early on that the best stories rarely come from press conferences. They come from a chat with a taxi driver, a shop owner or a fresh graduate. My job is to listen carefully, check the facts before I publish them, and tell the story in a way everyone can understand.
+
+And if you ask about my tools of the trade: a small notebook, a charged phone and a cup of coffee I never manage to drink while it's still hot.
+
+
+
+### Prompt B (precise)
+
+Hi there! I'm Maya Chen, a journalist at L'Equipe, and I've spent the last ten years covering women's football. The opening whistle still gets my heart racing!
+
+I started out in half-empty stands and on side pitches, notebook in hand, rain coming down. From there I watched the game grow before my eyes: stadiums filling up, the tactical level soaring, and players who once trained after work becoming stars people know by name.
+
+My job isn't just to report the score. I want to know why the press suddenly stepped up in the 60th minute, how one subtle movement from a midfielder split a whole defence open, and what story lies behind the young woman who scored the winner. I care about precision, because these players deserve serious analysis, not polite applause. And I write with passion, because football without it is just numbers.
+
+So if you want to talk tactics, rising talent or where the game is heading, pull up a chair. The coffee's on me, and it's going to be a long chat! ⚽
+
+
+
+### Why one is better
+
+Result B is more useful because the prompt specified the name, specialty, publication, experience and writing style, so the text has a clear voice and focus. In result A, the AI invented these details by itself, so I had no control over who was writing. A precise prompt gives a result that is much closer to what I actually need.
+
+
+
+## Title Prompts
+
+
+
+### Event
+
+I received an email on Gmail saying that someone was trying to hack my account. The email had a link asking me to take action. After seeing it, I changed my password. I also turned on two-factor authentication to protect my account.
+
+
+
+### Prompt 1 result
+
+"Someone Tried to Hack My Account: How One Gmail Alert Pushed Me to Change My Password and Turn On 2FA"
+
+Shorter options:
+
+- "The Email That Made Me Take My Security Seriously"
+
+- "One Alert, Two Steps: Securing My Gmail Account"
+
+
+
+### Prompt 2 result
+
+"Someone's Knocking on My Gmail: How I Bolted the Door"
+
+
+
+### Prompt 3 result
+
+1."Someone Is Trying to Hack Your Account: Would You Click?"
+
+It puts readers in the moment of decision and makes them curious about whether the warning can be trusted.
+
+2."Real Alert or Phishing Trap? What to Do When Gmail Security Warnings Arrive"
+
+It names the central dilemma and promises practical guidance.
+
+3."One Email, Two Defenses: How I Responded to a Gmail Hacking Warning"
+
+Its first-person angle feels personal and highlights the two concrete steps you took, changing the password and enabling two-factor authentication.
+
+4."Before You Click That Security Link, Read This"
+
+It's direct and urgent, speaking to readers who may have a similar email sitting in their inbox right now.
+
+5."The Warning in My Inbox: Why the Link Was the Last Thing to Trust"
+
+It builds a sense of story while delivering a clear security lesson.
+
+
+
+
+
+### What I would change
+
+I would tell the AI who the readers are, for example everyday Gmail users with no IT background. I would also ask for short titles that warn readers without scaring them.
+
+
+

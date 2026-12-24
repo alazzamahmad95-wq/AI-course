@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Newsroom — Front Page</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .editions-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .edition-label {
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: #888;
+            margin-bottom: 0.5rem;
+        }
+        @media (max-width: 768px) {
+            .editions-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">AI-Generated Press</p>
+            <h1 class="publication-name">The Newsroom</h1>
+            <p class="publication-tagline">Powered by prompts. Written by you.</p>
+        </div>
+    </header>
+
+    <div class="editions-grid">
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Breaking News</span>
+                <span class="article-date" id="article-date-serious"></span>
+            </div>
+            <p class="edition-label">Serious Edition</p>
+            <div class="article-body">
+                            <p>Phishing Alert: How One Gmail User Dodged a Fake Hack Warning</p>
+            <br>
+            <p>Ahmad opened his Gmail inbox to find a stark warning: someone was allegedly trying to hack his account. The message included a urgent‑sounding link promising to “secure” his email. Instead of clicking, he paused, considered the risk, and took decisive steps to protect himself.</p>
+            <br>
+            <p>The email was a classic phishing attempt, using fear to push recipients into a hasty click. By mimicking Google’s branding and inserting a sense of emergency, such messages aim to harvest credentials or install malware. Fortunately, Ahmad recognized the red flag and avoided the trap.</p>
+            <br>
+            <p>After confirming the email was not from Google, Ahmad changed his password to a strong, unique phrase and activated two‑factor authentication (2FA). These actions create an extra barrier that even if a password is compromised, a malicious actor cannot log in without the second verification step.</p>
+            <br>
+            <p>Cybersecurity experts recommend a few simple habits: always verify the sender’s address, hover over links to see the true URL, and never enter login details on unsolicited pages. Enabling 2FA on all critical accounts, using a password manager, and keeping software up to date are proven ways to stay ahead of attackers.</p>
+            <br>
+            <p>“ I did not click the link. I changed my password and turned on two-factor authentication.”</p>
+            </div>
+        </article>
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Satirical Section</span>
+                <span class="article-date" id="article-date-satirical"></span>
+            </div>
+            <p class="edition-label">Satirical Edition</p>
+            <div class="article-body">
+                            <p>Gmail’s Latest Thriller: The Unclicked Link</p>
+            <br>
+            <p>Ahmad’s inbox was suddenly the stage for a high‑stakes cyber‑drama, complete with a warning that someone was “trying to hack his account.” The email, dressed in the familiar Gmail aesthetic, politely suggested he click a link to “take action” before the threat escalated.</p>
+            <br>
+            <p>The link, perched like a digital baited hook, promised an immediate resolution to a problem that might have been imagined by an over‑eager algorithm. In a world where phishing attempts are as common as coffee breaks, the mere presence of a clickable promise is enough to make the average user pause.</p>
+            <br>
+            <p>Ahmad, however, chose the path less traveled: he ignored the link entirely, as if it were a polite invitation to a party he never wanted to attend. His response was not a frantic scramble but a measured decision to change his password—a ritual as old as the first password ever typed.</p>
+            <br>
+            <p>To cap the episode, Ahmad activated two‑factor authentication, adding a second layer of protection that feels almost ceremonial in its formality. The whole affair unfolded with the quiet intensity of a spreadsheet update, leaving no room for melodrama.</p>
+            <br>
+            <p>"I did not click the link. I changed my password and turned on two-factor authentication."</p>
+            </div>
+        </article>
+
+    </div>
+
+    <footer class="site-footer">
+        <p>Agentic 0x0 &mdash; Hello, World! &mdash; Discovery Piscine AI</p>
+    </footer>
+
+    <script>
+        const opts = { weekday: "long", year: "numeric", month: "long", day: "numeric" };
+        const dateStr = new Date().toLocaleDateString("en-GB", opts);
+        document.getElementById("article-date-serious").textContent   = dateStr;
+        document.getElementById("article-date-satirical").textContent = dateStr;
+    </script>
+
+</body>
+</html>
