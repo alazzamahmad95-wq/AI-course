@@ -38,7 +38,7 @@ Omar Haddad is a journalist from Jordan who covers cybersecurity, from online sc
 
 ### Prompt A (vague)
 
-Hi, I'm Sami, a journalist from Amman. I've been in journalism for about eight years, and I mostly write about people's everyday concerns and about technology and how it shapes our lives.
+Hi, I'm Omar , a journalist from Amman. I've been in journalism for about eight years, and I mostly write about people's everyday concerns and about technology and how it shapes our lives.
 
 I started out as a field reporter, and I learned early on that the best stories rarely come from press conferences. They come from a chat with a taxi driver, a shop owner or a fresh graduate. My job is to listen carefully, check the facts before I publish them, and tell the story in a way everyone can understand.
 
@@ -48,7 +48,7 @@ And if you ask about my tools of the trade: a small notebook, a charged phone an
 
 ### Prompt B (precise)
 
-Hi there! I'm Maya Chen, a journalist at L'Equipe, and I've spent the last ten years covering women's football. The opening whistle still gets my heart racing!
+Hi there! I'm Omar Haddad, a journalist at L'Equipe, and I've spent the last ten years covering women's football. The opening whistle still gets my heart racing!
 
 I started out in half-empty stands and on side pitches, notebook in hand, rain coming down. From there I watched the game grow before my eyes: stadiums filling up, the tactical level soaring, and players who once trained after work becoming stars people know by name.
 
